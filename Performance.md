@@ -1,6 +1,7 @@
 I'm starting performance profiling with the process-bigraph test_grow_divide.
 
 These are the top hotspots in the code based on time spent in a particular method:
+
 `   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
 1648459/904167    0.585    0.000    1.056    0.000 type_system.py:327(find)
 1829799/1233592    0.529    0.000    1.410    0.000 type_system.py:434(access)
