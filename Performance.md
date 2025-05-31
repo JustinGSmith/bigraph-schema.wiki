@@ -26,10 +26,11 @@ These are the top hotspots in the code based on time spent in a particular metho
 
   `1164022    0.113    0.000    0.113    0.000 {method 'startswith' of 'str' objects}`
 
-`5   215027    0.103    0.000    0.186    0.000 type_system.py:151(lookup_registry)`
+`   215027    0.103    0.000    0.186    0.000 type_system.py:151(lookup_registry)`
 
 
 the profile was calculated using the standard cProfile.run(...)
+
 `>>> import cProfile; cProfile.run('test_grow_divide(register_types(ProcessTypes()))', sort='time')`
 
 this validates my intuition of where the code was spending the most time based on stepping through in ipdb
